@@ -1,4 +1,4 @@
-Welcome to the Exericio B wiki!
+Welcome to the Project B wiki!
 
 
 # Equipe:
